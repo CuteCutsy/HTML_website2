@@ -1,0 +1,28 @@
+{
+    "student": {
+        "name": "Крестьянинова Яна Сергеевна",
+        "email": "yskrestyaninova@edu.hse.ru",
+        "photo": "photo.jpg",
+        "works": [
+            {"title": "Контрольная 1", "url": "https://github.com/CuteCutsy/HTML_website.git"},
+            {"title": "Контрольная 2", "url": "#"}
+        ]
+    },
+    "program": {
+        "name": "Дизайн. Гейм-дизайн",
+        "url": "https://design.hse.ru/ba/design/game",
+        "description": "Сегодня видеоигры — это больше, чем простое развлечение; их можно воспринимать как сложную модель, волшебное зеркало, которое отражает человеческие взаимоотношения, общественные процессы и окружающий нас мир в целом."
+    },
+    "director": {
+        "name": "Кузнецова Александра Владимировна",
+        "email": "a.kuznetsova@hse.ru",
+        "photo": "https://design.hse.ru/system/widget_fields/field_attachments/000/030/973/large_80/%D0%9A%D1%83%D0%B7%D0%BD%D0%B5%D1%86%D0%BE%D0%B2%D0%B0_%D0%A1%D0%B0%D1%88%D0%B0_300%D1%85300.jpg?1721147910",
+        "url": "https://www.hse.ru/staff/kuznetsova/"
+    },
+    "manager": {
+        "name": "Матвиенко Бамба Владимировна",
+        "email": "bmatvienko@hse.ru",
+        "photo": "https://design.hse.ru/system/widget_fields/field_attachments/000/030/977/large_80/%D0%9C%D0%B0%D1%82%D0%B2%D0%B8%D0%B5%D0%BD%D0%BA%D0%BE-%D0%91%D0%B0%D0%BC%D0%B1%D0%B0_IMG_6466%D0%B0.jpg?1721147910",
+        "url": "https://www.hse.ru/org/persons/14279095"
+    }
+}

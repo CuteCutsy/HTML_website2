@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Заказать котика</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">САЙТИК</div>
+            <button class="menu-toggle" onclick="document.querySelector('nav ul').classList.toggle('show')">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="info1.html">О проекте</a></li>
+                    <li><a href="gallery.html">Опрос</a></li>
+                    <li><a href="about.html">Обо мне</a></li>
+                    <li><a href="form.html" class="active">Заказать котика</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h2 style="text-align: center; margin-bottom: 2rem;">Оформление заказа котика</h2>
+        
+        <!-- Форма отправляет данные по адресу -->
+        <form action="https://formspree.io/f/xbgyjvkn" method="POST">
+            
+            <!-- Ваше имя -->
+            <div>
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="customer_name" required placeholder="Яна Крестьянинова">
+            </div>
+
+            <!-- Email -->
+            <div>
+                <label for="email">Ваш Email:</label>
+                <input type="email" id="email" name="customer_email" required placeholder="cat@example.com">
+            </div>
+
+            <!-- Количество котиков -->
+            <div>
+                <label for="quantity">Сколько котиков вы хотите?:</label>
+                <input type="number" id="quantity" name="cat_quantity" min="1" max="10" value="1" required>
+            </div>
+
+            <!-- Выбор окраса -->
+            <div>
+                <label for="color">Выберите окрас котика:</label>
+                <select id="color" name="cat_color">
+                    <option value="black">Черная тьма</option>
+                    <option value="white">Белый пушистый</option>
+                    <option value="ginger">Рыжий черт</option>
+                    <option value="rainbow">Радужный эксклюзив</option>
+                </select>
+            </div>
+
+            <!-- Способ доставки -->
+            <div>
+                <label>Как доставить котика?:</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="delivery_type" value="pickup" checked> Самовывоз</label>
+                    <label><input type="radio" name="delivery_type" value="courier"> Курьер</label>
+                    <label><input type="radio" name="delivery_type" value="teleport"> Телепортация</label>
+                </div>
+            </div>
+
+            <!-- Адрес -->
+            <div>
+                <label for="address">Адрес доставки:</label>
+                <input type="text" id="address" name="delivery_address" placeholder="ул. Шерстково, д. 1, кв. 2">
+            </div>
+
+            <!-- Checkbox -->
+            <div class="radio-group">
+                <label><input type="checkbox" name="agree_terms" value="yes" required> Я согласен(на) на обработку данных</label>
+            </div>
+
+            <!-- Кнопка отправки -->
+            <button type="submit">Заказать</button>
+        </form>
+    </main>
+</body>
+</html>
