@@ -5,7 +5,7 @@
         "photo": "photo.jpg",
         "works": [
             {"title": "Контрольная 1", "url": "https://github.com/CuteCutsy/HTML_website.git"},
-            {"title": "Контрольная 2", "url": "#"}
+            {"title": "Контрольная 2", "url": "https://github.com/CuteCutsy/HTML_website2.git"}
         ]
     },
     "program": {
