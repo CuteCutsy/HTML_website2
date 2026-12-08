@@ -1,28 +1,28 @@
-// Ждем, пока загрузится весь HTML-код страницы
+// Ждем, пока страница полностью загрузится
 document.addEventListener('DOMContentLoaded', function() {
     
     // Находим элемент на странице, куда будем складывать карточки
     const container = document.getElementById('gallery-container');
 
-    // Запрашиваем данные из файла items.json
+    // Данные из файла из items.json
     fetch('data/items.json')
         .then(response => {
-            // Если файл не найден или ошибка - ошибка
+            // Проверка, что файл успешно загрузился
             if (!response.ok) {
                 throw new Error('Ошибка загрузки JSON');
             }
-            // Превращаем ответ в объект JavaScript
+            // Ответ в объект, с которым может работать JS
             return response.json(); 
         })
         .then(data => {
             // Перебираем каждый элемент массива
             data.forEach(item => {
-                // Создаем новый div для карточки
+                // Новый div для карточки
                 const card = document.createElement('div');
-                // Добавляем класс для стилей
+                // Класс для стилей
                 card.className = 'card';
                 
-                // Заполняем карточку HTML-кодом
+                // Заполняет карточку HTML-кодом
                 card.innerHTML = `
                     <img src="${item.img}" alt="Котик"> <!-- Картинка из JSON -->
                     <h3 style="font-size: 1.2rem; margin-bottom: 5px;">${item.title}</h3> <!-- Название -->

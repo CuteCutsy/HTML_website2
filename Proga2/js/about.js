@@ -1,7 +1,7 @@
 // Ждем, пока страница полностью загрузится
 document.addEventListener('DOMContentLoaded', function() {
     
-    // Пустой блок на странице (id="about-content"), чтобы потом его заполнить
+    // Находим элемент на странице, куда будем складывать карточки
     const container = document.getElementById('about-content');
 
     // Данные из файла student.json
@@ -20,13 +20,9 @@ document.addEventListener('DOMContentLoaded', function() {
                 <section>
                     <h2>Студент</h2>
                     <div class="person-card">
-                        <!-- Берем фото из data.student.photo -->
                         <img src="${data.student.photo}" alt="Фото студента">
-                        <!-- Берем имя из data.student.name -->
                         <h3>${data.student.name}</h3>
-                        <!-- Берем email и делаем ссылку, чтобы можно было написать -->
                         <p>Email: <a href="mailto:${data.student.email}">${data.student.email}</a></p>
-                        <!-- Перебираем массив с контрольными (map - это цикл) -->
                         <p>Мои работы: 
                             ${data.student.works.map(w => `<a href="${w.url}">${w.title}</a>`).join(' | ')}
                         </p>
@@ -62,7 +58,7 @@ document.addEventListener('DOMContentLoaded', function() {
             `;
         })
         .catch(error => {
-            // Красная ошибка
+            // Если произошла ошибка
             container.innerHTML = '<p style="color: red; text-align: center;">Ошибка загрузки данных. Проверьте файл data/student.json.</p>';
             console.error(error);
         });
